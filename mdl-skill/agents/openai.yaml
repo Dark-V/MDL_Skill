@@ -1,0 +1,4 @@
+interface:
+  display_name: "MDL_Skill"
+  short_description: "Курсы, сроки, оценки и задания в вашем Moodle"
+  default_prompt: "Используй $mdl-skill, чтобы показать мои курсы Moodle, прогресс и ближайшие сроки."
